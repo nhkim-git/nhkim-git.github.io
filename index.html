@@ -1,120 +1,158 @@
-<!DOCTYPE html>
+---
+layout: null
+---
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>김남희 | 역사도시연구실</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>김남희 | 역사도시연구실</title>
+<style>
+*{box-sizing:border-box}
+:root{--navy:#102844;--blue:#315f96;--line:#dbe3eb}
+body{margin:0;color:var(--navy);font:17px/1.8 "KoPubWorld돋움체","KoPubWorldDotum","Apple SD Gothic Neo","Malgun Gothic",sans-serif;letter-spacing:-.035em;word-break:keep-all}
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+aside{position:fixed;inset:0 auto 0 0;width:268px;background:var(--navy);padding:54px 24px;overflow:auto;color:white}
+.brand{display:block;font-size:1.55rem;font-weight:700;margin:0 12px 44px}
+small{display:block;font:600 .76rem/1.6 Arial,sans-serif;letter-spacing:.13em;color:var(--blue)}
+.brand small{color:#a7c7e7;font-size:.67rem}
+nav a{display:block;padding:12px 14px;color:#dce8f7;border-left:3px solid transparent}
+nav a[aria-current],nav a:hover{background:#203e60;border-color:#91c6ff;color:white;text-decoration:none}
+main{margin-left:268px;padding:clamp(40px,7vw,110px) 7vw}
+section{max-width:960px;margin:auto}
+h1,h2,h3{line-height:1.42;letter-spacing:-.055em}
+h1{font-size:clamp(2rem,3.6vw,3.65rem);margin:18px 0 26px}
+h2{font-size:1.45rem;margin:0 0 12px}
+p{margin:0 0 1em;color:#40546b}
+.intro{background:#edf3f9;border-top:4px solid #315f96;padding:clamp(24px,4vw,64px);margin-bottom:40px}
+.intro p{font-size:1.12rem}
+.btn{display:inline-block;background:var(--navy);color:white;padding:10px 19px;font-size:1rem;margin-top:10px}
+.row{display:block;padding:22px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.row strong{display:block;font-size:1.18rem}
+.row span{color:var(--blue);font-size:.9rem}
+details{border-top:1px solid var(--line);margin-top:46px;padding:16px 0}
+summary{cursor:pointer;color:#45607d;font-size:.95rem}
+details p{font-size:1rem;margin:12px 0 0}
+footer{margin-top:70px;color:#61718a;font-size:.85rem;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:800px){
+aside{position:static;width:auto;padding:20px 5%}
+.brand{margin:0 0 15px;font-size:1.3rem}
+nav{display:grid;grid-template-columns:repeat(3,1fr)}
+nav a{font-size:.91rem;text-align:center;padding:9px 0;border-left:0;border-bottom:2px solid transparent}
+main{margin:0;padding:34px 5%}
+body{font-size:16px}
+}
 
-    <style>
-        body {
-            margin: 0;
-            font-family: "KoPubWorld돋움체", "맑은 고딕", sans-serif;
-            color: #263548;
-            background: #ffffff;
-            line-height: 1.9;
-            word-break: keep-all;
-        }
-
-        header {
-            background: #102844;
-            color: white;
-            padding: 85px 8%;
-        }
-
-        header small {
-            color: #b6cce6;
-            letter-spacing: 3px;
-        }
-
-        h1 {
-            font-size: clamp(32px, 5vw, 52px);
-            margin: 15px 0;
-            letter-spacing: -2px;
-        }
-
-        header p {
-            font-size: 19px;
-            color: #e1e9f2;
-        }
-
-        main {
-            max-width: 950px;
-            margin: auto;
-            padding: 40px 8%;
-        }
-
-        section {
-            padding: 25px 0;
-            border-bottom: 1px solid #dce3eb;
-        }
-
-        h2 {
-            font-size: 25px;
-            color: #102844;
-            border-left: 5px solid #3566a3;
-            padding-left: 15px;
-        }
-
-        li {
-            margin-bottom: 8px;
-        }
-
-        footer {
-            text-align: center;
-            background: #f1f4f8;
-            padding: 30px;
-            color: #65758a;
-            font-size: 14px;
-        }
-    </style>
+.paper{border-top:1px solid var(--line);padding:30px 0}
+.paper h2{margin:10px 0 4px;font-size:clamp(1.22rem,2vw,1.55rem)}
+.paper .sub{font-size:1rem;color:#536886;margin-bottom:12px}
+.paper .ref{font-size:.94rem;color:#315f96}
+.paper details{margin:15px 0;padding:0;border:0}
+.paper summary{font-size:1rem;font-weight:700;color:var(--navy)}
+.paper a{display:inline-block;color:#26548d;font-size:.92rem;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px;margin-right:20px}
+#research>p{max-width:42em;margin-bottom:2em}
+</style>
 </head>
-
 <body>
-
-<header>
-    <small>HISTORIC CITY PLANNING</small>
-    <h1>역사도시연구실</h1>
-    <p>역사성을 기반으로 미래에도 지속가능한 도시를 연구합니다.</p>
-</header>
-
+<aside>
+<a class="brand" href="#home">역사도시연구실<small>HISTORIC CITY PLANNING</small></a>
+<nav aria-label="주요 메뉴">
+<a href="#home">홈</a>
+<a href="#about">연구자 소개</a>
+<a href="#research">연구논문</a>
+<a href="#projects">프로젝트</a>
+<a href="#books">저서·기고</a>
+<a href="#atlas">역사도시 지도</a>
+</nav>
+</aside>
 <main>
+<section id="home">
+<div class="intro">
+<small>HISTORIC CITY PLANNING</small>
+<h1>역사도시연구실</h1>
+<p>역사성을 기반으로 미래에도 지속가능한 도시를 연구합니다.</p>
+<strong>김남희 · Namhee Kim</strong><br>도시공학박사 · 도시계획기술사
+</div>
+<h2>주요 연구 분야</h2>
+<p>역사도시계획 · 고도보존 및 육성 · 역사문화권 정비<br>역사적 도시경관 · GIS 기반 역사도시 공간분석</p>
+<a class="btn" href="#research">연구논문 보기</a>
+</section>
+<section id="about" hidden>
+<small>ABOUT</small><h1>김남희</h1>
+<p>Namhee Kim · 도시공학박사 · 도시계획기술사</p>
+<p>도시의 역사적 정체성을 회복하고, 역사문화유산과 현대인의 삶이 조화를 이루는 도시계획의 방향을 연구합니다.</p>
+<div class="row"><h2>향후 연구계획</h2>
+<ul><li>역사도시 공간정보 아틀라스 구축</li><li>김해 고도의 공간구조 분석</li><li>역사도시계획과 AI의 접목</li></ul></div>
+</section>
+<section id="research" hidden>
+<small>RESEARCH</small><h1>연구논문</h1>
+<p>역사지구의 주거환경을 개선하면서 문화유산을 어떻게 지킬 수 있을까요? 스페인의 특별보호계획과 경주 한옥지구의 주민지원사업을 통해 도시계획과 유산 보존을 함께 추진하는 방법을 살펴봤습니다.</p>
+<article class="paper">
+<small>2021 · 경주</small>
+<h2>역사문화환경의 도시적 재생을 위한 제도개선방안 연구</h2>
+<p class="sub">경주 황남·인왕 한옥지구 사례를 중심으로</p>
+<p class="ref">김남희 · 이희정<br>한국건축역사학회 『건축역사연구』 제30권 제4호, 91–102쪽</p>
+<details><summary>연구 요약</summary>
+<p>경주 황남·인왕 한옥지구에서 한옥 보조금을 지원한 뒤에도 주민들은 왜 한옥 규제에 이의를 제기했을까? 문헌조사와 현장조사, 심층면접을 통해 주민지원사업과 지구단위계획이 서로 다른 시기에 추진되면서 생긴 문제를 분석했다.</p>
+<p>한옥 지원으로 물리적 환경은 개선됐지만, 주민들이 느끼는 생활의 불편과 유지비 부담은 남았다. 연구는 계획 초기부터 주민지원사업과 도시관리계획을 함께 수립하고, 한옥 경관을 유지하면서도 주거 편의를 높이는 다양한 건축 대안을 주민과 협의할 것을 제안한다.</p></details>
+<a href="https://doi.org/10.7738/JAH.2021.30.4.091" target="_blank" rel="noopener">DOI 10.7738/JAH.2021.30.4.091</a>
+<a href="https://m.riss.kr/search/detail/DetailView.do?control_no=e62f761b4049a911e9810257f7042666&amp;p_mat_type=1a0202e37d52c72d" target="_blank" rel="noopener">RISS 논문 정보 ↗</a>
+</article>
+<article class="paper">
+<small>2019 · 스페인</small>
+<h2>문화유산 보존과 도시재생을 통합한 역사문화환경 관리방안 연구</h2>
+<p class="sub">스페인 톨레도와 알칼라 데 에나레스의 특별보호계획을 대상으로</p>
+<p class="ref">김남희 · 이희정<br>대한국토·도시계획학회 『국토계획』 제54권 제3호, 191–214쪽</p>
+<details><summary>연구 요약</summary>
+<p>스페인 두 도시의 특별보호계획을 비교해 역사유산법과 도시계획 제도가 역사지구에서 어떻게 맞물리는지 분석했다. 특히 유산의 공공 활용, 노후 주거지의 통합재생지구 지정, 역사적 건축물의 특성을 지키기 위한 정비 기준을 살폈다.</p>
+<p>두 사례를 토대로 국내에서도 문화유산 주변의 건축행위 관리와 주민의 주거환경 개선을 하나의 계획에 담을 수 있도록 문화유산 관련 법제와 도시계획 법제를 연계할 것을 제안한다.</p></details>
+<a href="https://doi.org/10.17208/jkpa.2019.06.54.3.191" target="_blank" rel="noopener">DOI 10.17208/jkpa.2019.06.54.3.191</a>
+<a href="https://www.kpaj.or.kr/_PR/view/?aidx=20336&amp;bidx=2335" target="_blank" rel="noopener">학회 원문 보기 ↗</a>
+</article>
+<div id="papers">
+<!-- GitHub Pages가 저장소의 논문 PDF를 찾아 아래 목록을 만듭니다. -->
+{% assign papers = site.static_files | sort: 'name' %}
+{% for f in papers %}
+{% assign ext = f.extname | downcase %}
+{% assign prefix = f.basename | slice: 0, 3 %}
+{% if ext == '.pdf' and prefix == '논문_' %}
+<a class="row" href="{{ f.path | relative_url | escape }}" target="_blank" rel="noopener"><strong>{{ f.basename | remove_first: '논문_' | replace: '_', ' ' | escape }}</strong><span>PDF 원문 보기 ↗</span></a>
+{% endif %}
+{% endfor %}
+</div>
 
-    <section>
-        <h2>연구자 소개</h2>
-        <h3>김남희 | Namhee Kim</h3>
-        <p>도시공학박사 · 도시계획기술사</p>
-        <p>
-            도시의 역사적 정체성을 회복하고,
-            역사문화유산과 현대인의 삶이 조화를 이루는
-            도시계획의 방향을 연구합니다.
-        </p>
-    </section>
-
-    <section>
-        <h2>주요 연구 분야</h2>
-        <ul>
-            <li>역사도시계획</li>
-            <li>고도보존 및 육성</li>
-            <li>역사문화권 정비</li>
-            <li>역사적 도시경관</li>
-            <li>GIS 기반 역사도시 공간분석</li>
-        </ul>
-    </section>
-
-    <section>
-        <h2>향후 연구계획</h2>
-        <ul>
-            <li>역사도시 공간정보 아틀라스 구축</li>
-            <li>김해 고도의 공간구조 분석</li>
-            <li>역사도시계획과 AI의 접목</li>
-        </ul>
-    </section>
-
+<details><summary>관리자 · 논문 올리기</summary>
+<p>공개가 허용된 원문만 올려주세요. 파일명을 ‘논문_논문 제목.pdf’로 정하면 아래 버튼에서 여러 편을 함께 등록할 수 있습니다.</p>
+<a class="btn" href="https://github.com/nhkim-git/nhkim-git.github.io/upload/main" target="_blank" rel="noopener">GitHub에서 PDF 올리기 ↗</a>
+<p>GitHub에 로그인한 뒤 파일을 끌어 놓고 Commit changes로 저장하세요. 게시가 끝나면 이 화면을 새로고침하세요.</p></details>
+</section>
+<section id="projects" hidden><small>PROJECTS</small><h1>프로젝트</h1><p>프로젝트 소개를 준비하고 있습니다.</p></section>
+<section id="books" hidden><small>PUBLICATIONS</small><h1>저서·기고</h1><p>저서와 기고문 목록을 준비하고 있습니다.</p></section>
+<section id="atlas" hidden><small>URBAN HERITAGE ATLAS</small><h1>역사도시 지도</h1><p>역사도시 공간정보 아틀라스를 준비하고 있습니다.</p></section>
+<footer>© 2026 김남희 · 역사도시연구실</footer>
 </main>
+<script>
+// 다운로드한 파일을 컴퓨터에서 열어볼 때도 빈 목록을 표시합니다.
+const papers = document.querySelector('#papers');
+if(location.protocol==='file:' || papers.textContent.includes('assign papers')){
+  papers.replaceChildren();
+  for(const node of Array.from(document.body.childNodes))
+    if(node.nodeType===3 && node.textContent.includes('layout: null')) node.remove();
+}
 
-<footer>
-    © 2026 Namhee Kim. Historic City Planning.
-</footer>
-
-</body>
-</html>
+function showPage(){
+  const sections=Array.from(document.querySelectorAll('main section'));
+  const current=sections.find(s=>'#'+s.id===location.hash)||sections[0];
+  sections.forEach(s=>s.hidden=s!==current);
+  document.querySelectorAll('nav a').forEach(link=>{
+    if(link.hash==='#'+current.id)link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  });
+  document.title=current.querySelector('h1').textContent+' | 김남희';
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',showPage);
+showPage();
+</script>
+</body></html>
