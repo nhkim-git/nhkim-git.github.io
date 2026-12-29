@@ -52,6 +52,13 @@ body{font-size:16px}
 .paper summary{font-size:1rem;font-weight:700;color:var(--navy)}
 .paper a{display:inline-block;color:#26548d;font-size:.92rem;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:4px;margin-right:20px}
 #research>p{max-width:42em;margin-bottom:2em}
+.talk{display:grid;grid-template-columns:1fr 2.4fr;gap:clamp(20px,3vw,40px);border-top:2px solid var(--navy);padding-top:28px}
+.talk img{width:100%;border:1px solid var(--line)}
+.talk .event{font-weight:700;color:var(--blue);font-size:.94rem}
+.talk .btn{border:1px solid var(--navy);padding:8px 14px}
+.talk .posterlink{background:white;color:var(--navy)}
+@media(max-width:1000px){.talk{grid-template-columns:1fr}.talk>div{grid-row:1}.talk img{max-width:280px}}
+@media(max-width:540px){nav a{padding:8px 1px;font-size:.8rem;align-content:center}}
 </style>
 </head>
 <body>
@@ -62,7 +69,7 @@ body{font-size:16px}
 <a href="#about">연구자 소개</a>
 <a href="#research">연구논문</a>
 <a href="#projects">프로젝트</a>
-<a href="#books">저서·기고</a>
+<a href="#books">저서·기고·학술발표</a>
 <a href="#atlas">역사도시 지도</a>
 </nav>
 </aside>
@@ -128,7 +135,18 @@ body{font-size:16px}
 <p>GitHub에 로그인한 뒤 파일을 끌어 놓고 Commit changes로 저장하세요. 게시가 끝나면 이 화면을 새로고침하세요.</p></details>
 </section>
 <section id="projects" hidden><small>PROJECTS</small><h1>프로젝트</h1><p>프로젝트 소개를 준비하고 있습니다.</p></section>
-<section id="books" hidden><small>PUBLICATIONS</small><h1>저서·기고</h1><p>저서와 기고문 목록을 준비하고 있습니다.</p></section>
+<section id="books" hidden>
+<small>PUBLICATIONS &amp; TALKS</small><h1>저서·기고·학술발표</h1>
+<article class="talk">
+<a href="gimhae-2026-poster.pdf" target="_blank" rel="noopener"><img src="gimhae-2026-poster.png" alt="김해 고도 지정을 위한 학술대회 포스터 PDF 열기"></a>
+<div>
+<p class="event">학술발표 · 발제 1 &nbsp; | &nbsp; <time datetime="2026-12-08">2026. 12. 8.</time></p>
+<h2>고도(古都) 보존육성 정책에서 ‘지구’ 설정의 정책적 의의</h2>
+<p>김남희 · 김해 고도 지정을 위한 학술대회<br>국립김해박물관 강당 · 김해시 주최 · 건축공간연구원 주관</p>
+<p>고도에서 어디까지 보존하고, 어느 지역에 사업과 주민지원을 집중할 것인가? 경주·공주·부여·익산의 지구 설정 사례를 비교하고, 기본계획 수립 주체가 지자체에서 국가로 바뀌면서 지구 경계를 정하는 데 어떤 정책적 의미가 생겼는지 살펴보았다.</p>
+<a class="btn" href="gimhae-2026-talk.pdf" target="_blank" rel="noopener">발표자료 PDF · 32쪽 ↗</a>
+<a class="btn posterlink" href="gimhae-2026-poster.pdf" target="_blank" rel="noopener">포스터 PDF ↗</a>
+</div></article></section>
 <section id="atlas" hidden><small>URBAN HERITAGE ATLAS</small><h1>역사도시 지도</h1><p>역사도시 공간정보 아틀라스를 준비하고 있습니다.</p></section>
 <footer>© 2026 김남희 · 역사도시연구실</footer>
 </main>
